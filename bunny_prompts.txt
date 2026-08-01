@@ -1,0 +1,31 @@
+Batch prompts (6 lines):
+a photorealistic full-body portrait of a fictional character, a consenting adult woman in a tasteful Playboy-style bunny outfit, fitted black satin corset with subtle sheen, black satin high-waist briefs, black satin bunny ears, white satin bow tie, small fluffy tail, sheer black stockings with garter straps, black patent high heels, elegant makeup, confident playful standing pose, neutral studio backdrop, softbox lighting with cinematic rim light, realistic skin texture and proportions, natural skin tones, high detail, sharp focus, 8k photoreal, tasteful, not explicit
+a photorealistic full-body portrait of a fictional character, a consenting adult woman in a tasteful Playboy-style bunny outfit, fitted black satin corset, dramatic cinematic rim lighting, softbox key light, subtle specular highlights on satin, glossy skin tones, slight warm color grading, model looking slightly to camera, studio luxury feel, realistic, tasteful, not explicit
+a photorealistic full-body portrait of a fictional character, a consenting adult woman in a tasteful Playboy-style bunny outfit, playful contrapposto stance with one hand on hip and one leg slightly bent, slight smile, natural relaxed fingers, visible small fluffy tail, medium depth of field, studio lighting, realistic skin texture, tasteful, not explicit
+a photorealistic full-body portrait of a fictional character, a consenting adult woman in a tasteful Playboy-style bunny outfit, high-fashion editorial styling, elongated pose, strong directional side light, deep contrast shadow, glossy black heels, subtle jewelry, editorial crop full body, realistic, tasteful, not explicit
+a photorealistic full-body portrait of a fictional character, a consenting adult woman in a tasteful Playboy-style bunny outfit, luxury lounge background with velvet sofa and shallow bokeh, warm ambient lighting, champagne glass in hand, moody cinematic atmosphere, refined styling, realistic, tasteful, not explicit
+a photorealistic full-body portrait of a fictional character, a consenting adult woman in a tasteful Playboy-style bunny outfit, softer pastel rim light, softer shadows, gentle smile, slightly tousled hair, natural retouching, romantic editorial feel, realistic, tasteful, not explicit
+
+Negative prompt (use once for the whole batch):
+nsfw explicit nudity, nipples, genitals, penis, vagina, child, lowres, watermark, text, signature, deformed, extra limbs, bad anatomy, blurry, overexposed, plastic skin, cartoonish
+
+Recommended WebUI settings (txt2img):
+- Size: 1024x1536 (portrait full-body). If VRAM constrained, use 768x1152.
+- Sampler: DPM++ 2M Karras (or Euler a)
+- Sampling steps: 35 (try 30-45)
+- CFG Scale: 7.0 (6.5-8.0)
+- Batch count: 6 (matches the 6 prompts)
+- Batch size: 1
+- Seed: leave random for variety (or set for reproducibility)
+- Enable face restoration (GFPGAN/CodeFormer) if desired
+- If using img2img/inpainting to edit an existing image, use mask-only inpaint with denoising 0.45-0.6
+
+Quick paste/run instructions:
+1. Open txt2img in AUTOMATIC1111 WebUI.
+2. Open this file and copy the 6 prompt lines into the "Batch prompts" box.
+3. Paste the Negative prompt into the Negative prompt field (applies to all batch prompts).
+4. Set Size, Sampler, Steps, CFG, and Batch count as above.
+5. Start generation and review outputs. Use img2img/inpaint for refinements if needed.
+
+Notes:
+- These prompts are for fictional consenting adults and avoid explicit nudity. If you want color variants (red/white/pastel) or a pin-up/stylized batch file as well, ask and I will create additional files.
